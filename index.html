@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An educational, Bootstrap-powered recreation of the NVIDIA homepage.">
+  <title>NVIDIA </title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/nvidia-mark.svg">
+  <!-- Bootstrap 5.3.6 is stored locally, so the site also works without internet. -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Main navigation -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white" aria-label="Main navigation">
+      <div class="container-fluid nav-container">
+        <a class="navbar-brand brand-lockup" href="#top" aria-label="NVIDIA home">
+          <img src="assets/img/nvidia-mark.svg" alt="" class="brand-mark">
+          <span class="brand-word">NVIDIA</span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto align-items-lg-center">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#solutions" role="button" data-bs-toggle="dropdown" aria-expanded="false">Solutions</a>
+              <ul class="dropdown-menu nav-mega-menu">
+                <li><a class="dropdown-item" href="#ai">Artificial Intelligence</a></li>
+                <li><a class="dropdown-item" href="#robotics">Robotics and Edge AI</a></li>
+                <li><a class="dropdown-item" href="#datacenter">Data Center and Cloud</a></li>
+                <li><a class="dropdown-item" href="#automotive">Automotive</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#industries" role="button" data-bs-toggle="dropdown" aria-expanded="false">Industries</a>
+              <ul class="dropdown-menu nav-mega-menu">
+                <li><a class="dropdown-item" href="#industries">Healthcare</a></li>
+                <li><a class="dropdown-item" href="#industries">Manufacturing</a></li>
+                <li><a class="dropdown-item" href="#industries">Automotive</a></li>
+                <li><a class="dropdown-item" href="#industries">Financial Services</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#gaming">For You</a></li>
+            <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="#drivers">Drivers</a></li>
+            <li class="nav-item"><a class="nav-link" href="#support">Support</a></li>
+          </ul>
+
+          <div class="nav-tools d-flex align-items-center gap-3">
+            <button class="icon-button" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            </button>
+            <a class="icon-button account-icon" href="#account" id="account" aria-label="NVIDIA account">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"></circle><path d="M4.8 20c.7-3.6 3.2-5.5 7.2-5.5s6.5 1.9 7.2 5.5"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="search-panel" id="searchPanel" hidden>
+      <form class="container search-form" id="siteSearchForm" role="search">
+        <label class="visually-hidden" for="siteSearch">Search NVIDIA</label>
+        <input id="siteSearch" type="search" class="form-control" placeholder="What are you looking for?" autocomplete="off">
+        <button class="btn btn-nvidia" type="submit">Search</button>
+        <button class="search-close" id="searchClose" type="button" aria-label="Close search">×</button>
+      </form>
+      <p class="search-hint container" id="searchHint">Search this demo page for AI, gaming, robotics, data center, or automotive.</p>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero carousel -->
+    <section class="hero-section" id="top" aria-label="Featured NVIDIA stories">
+      <div id="homeHero" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="7000">
+        <div class="carousel-indicators hero-indicators">
+          <button type="button" data-bs-target="#homeHero" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#homeHero" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#homeHero" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active hero-slide hero-slide-gtc">
+            <div class="hero-shade"></div>
+            <div class="container hero-content-wrap">
+              <div class="hero-copy">
+                <p class="eyebrow">March 15–18, 2027 <span></span> San Jose, California</p>
+                <h1>NVIDIA GTC<br><span>2027</span></h1>
+                <p class="hero-description">The conference for the era of AI. Connect with the people building the next wave of computing.</p>
+                <div class="hero-actions">
+                  <a href="#gtc" class="btn btn-nvidia btn-lg">Explore GTC <span aria-hidden="true">↗</span></a>
+                  <a href="#latest" class="btn btn-outline-light btn-lg">Discover what's new</a>
+                </div>
+              </div>
+            </div>
+            <div class="hero-tag">THE NEXT WAVE STARTS HERE</div>
+          </div>
+
+          <div class="carousel-item hero-slide hero-slide-robotics">
+            <div class="hero-shade"></div>
+            <div class="container hero-content-wrap">
+              <div class="hero-copy">
+                <p class="eyebrow">Physical AI <span></span> Robotics</p>
+                <h2>AI that moves<br>the world forward.</h2>
+                <p class="hero-description">Build intelligent machines that can understand, reason, and interact with the physical world.</p>
+                <div class="hero-actions">
+                  <a href="#robotics" class="btn btn-nvidia btn-lg">Explore Robotics <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="hero-tag">INTELLIGENCE IN MOTION</div>
+          </div>
+
+          <div class="carousel-item hero-slide hero-slide-geforce">
+            <div class="hero-shade"></div>
+            <div class="container hero-content-wrap">
+              <div class="hero-copy">
+                <p class="eyebrow">NVIDIA GeForce RTX <span></span> Gaming</p>
+                <h2>Play. Create.<br><span>Experience more.</span></h2>
+                <p class="hero-description">Discover the power of RTX graphics, AI-powered performance, and next-generation gaming.</p>
+                <div class="hero-actions">
+                  <a href="#gaming" class="btn btn-nvidia btn-lg">Explore GeForce <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="hero-tag">RTX. IT'S ON.</div>
+          </div>
+        </div>
+        <button class="carousel-control-prev hero-control" type="button" data-bs-target="#homeHero" data-bs-slide="prev" aria-label="Previous slide">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next hero-control" type="button" data-bs-target="#homeHero" data-bs-slide="next" aria-label="Next slide">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Feature news strip -->
+    <section class="news-strip" id="latest">
+      <div class="container">
+        <div class="news-strip-heading">
+          <span class="section-kicker">NVIDIA NOW</span>
+          <a href="#stories" class="text-link">View all news <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="row g-0 news-row">
+          <article class="col-md-4 news-item">
+            <span class="news-category">Artificial Intelligence</span>
+            <a href="#ai">Perplexity Computer Runs on NVIDIA, Speeding Productivity</a>
+          </article>
+          <article class="col-md-4 news-item">
+            <span class="news-category">Manufacturing</span>
+            <a href="#industries">Building in America, for America</a>
+          </article>
+          <article class="col-md-4 news-item">
+            <span class="news-category">Data Center</span>
+            <a href="#datacenter">What AI Factories Can Learn From Aircraft Design</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main feature story -->
+    <section class="feature-banner section-space" id="gtc">
+      <div class="container">
+        <div class="feature-banner-card">
+          <div class="feature-banner-art" role="img" aria-label="Illustration of a connected technology city"></div>
+          <div class="feature-banner-copy">
+            <span class="section-kicker">INNOVATION AT SCALE</span>
+            <h2>Building in America,<br>for America.</h2>
+            <p>NVIDIA and its partners are helping strengthen manufacturing, create opportunities, and accelerate scientific discovery through advanced computing.</p>
+            <a class="text-link text-link-light" href="#industries">Learn More <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discover areas -->
+    <section class="discover-section section-space" id="solutions">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-kicker">WHAT'S POSSIBLE</span>
+          <h2>Accelerating the next wave<br class="d-none d-md-block"> of innovation</h2>
+          <p>From AI and robotics to gaming and scientific discovery, NVIDIA technology is transforming industries.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <article class="col-md-6 col-lg-3 discover-card" id="ai">
+            <a href="#ai" class="discover-link">
+              <div class="discover-image"><img src="assets/img/feature-ai.svg" alt="Abstract AI neural network illustration"></div>
+              <div class="discover-body">
+                <span class="card-label">AI & COMPUTING</span>
+                <h3>Artificial Intelligence</h3>
+                <p>Powering intelligent applications, agents, and breakthroughs across every industry.</p>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="col-md-6 col-lg-3 discover-card" id="gaming">
+            <a href="#gaming" class="discover-link">
+              <div class="discover-image"><img src="assets/img/feature-gaming.svg" alt="Abstract next-generation gaming graphics illustration"></div>
+              <div class="discover-body">
+                <span class="card-label">GAMING & CREATING</span>
+                <h3>GeForce RTX</h3>
+                <p>Experience ray tracing, AI-powered performance, and creative possibilities.</p>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="col-md-6 col-lg-3 discover-card" id="robotics">
+            <a href="#robotics" class="discover-link">
+              <div class="discover-image"><img src="assets/img/feature-robotics.svg" alt="Robotic arm illustration"></div>
+              <div class="discover-body">
+                <span class="card-label">PHYSICAL AI</span>
+                <h3>Robotics and Edge AI</h3>
+                <p>Develop autonomous machines that perceive, plan, and act in the real world.</p>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="col-md-6 col-lg-3 discover-card" id="datacenter">
+            <a href="#datacenter" class="discover-link">
+              <div class="discover-image"><img src="assets/img/feature-datacenter.svg" alt="AI data center server racks illustration"></div>
+              <div class="discover-body">
+                <span class="card-label">ACCELERATED COMPUTING</span>
+                <h3>Data Center</h3>
+                <p>Build the infrastructure that makes large-scale AI and accelerated computing possible.</p>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industry showcase -->
+    <section class="industry-section section-space" id="industries">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6 industry-copy">
+            <span class="section-kicker">NVIDIA FOR INDUSTRIES</span>
+            <h2>Transforming every industry.</h2>
+            <p>Accelerated computing and AI are driving a new era of discovery, productivity, and innovation. Explore how NVIDIA is helping organizations solve their biggest challenges.</p>
+            <div class="industry-tags">
+              <a href="#automotive">Automotive</a>
+              <a href="#healthcare">Healthcare</a>
+              <a href="#manufacturing">Manufacturing</a>
+              <a href="#industries">Financial Services</a>
+              <a href="#industries">Telecommunications</a>
+            </div>
+            <a href="#industries" class="btn btn-dark-outline">Explore Industries <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="col-lg-6">
+            <div class="industry-visual">
+              <img src="assets/img/building-america.svg" alt="Illustration of connected buildings, factories, and intelligent infrastructure">
+              <div class="visual-caption"><span class="caption-dot"></span> Accelerated by NVIDIA</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest stories -->
+    <section class="stories-section section-space" id="stories">
+      <div class="container">
+        <div class="stories-heading d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3">
+          <div>
+            <span class="section-kicker">THE LATEST</span>
+            <h2>Ideas moving the world forward.</h2>
+          </div>
+          <a href="#latest" class="text-link">Explore NVIDIA News <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="row g-4 mt-2">
+          <article class="col-md-4 story-card" id="automotive">
+            <div class="story-topline"><span>Automotive</span><span>01 / 03</span></div>
+            <div class="story-graphic story-graphic-one"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">AI</div></div>
+            <div class="story-content">
+              <h3>Reimagining the future of mobility</h3>
+              <p>AI, simulation, and accelerated computing are shaping the next generation of transportation.</p>
+              <a href="#automotive" aria-label="Read more about automotive AI">Read More <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="col-md-4 story-card" id="healthcare">
+            <div class="story-topline"><span>Healthcare</span><span>02 / 03</span></div>
+            <div class="story-graphic story-graphic-two"><div class="pulse-line"></div><div class="pulse-circle"></div></div>
+            <div class="story-content">
+              <h3>Accelerating the next era of medicine</h3>
+              <p>Researchers are using AI to unlock new insights and advance the discovery of treatments.</p>
+              <a href="#healthcare" aria-label="Read more about AI in healthcare">Read More <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="col-md-4 story-card" id="manufacturing">
+            <div class="story-topline"><span>Manufacturing</span><span>03 / 03</span></div>
+            <div class="story-graphic story-graphic-three"><div class="factory-shape"><i></i><i></i><i></i></div><div class="factory-grid"></div></div>
+            <div class="story-content">
+              <h3>Build smarter with digital twins</h3>
+              <p>Connect real-world operations to virtual worlds to design, test, and optimize with confidence.</p>
+              <a href="#manufacturing" aria-label="Read more about digital twins">Read More <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product / developer links -->
+    <section class="explore-section section-space" id="shop">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-kicker">EXPLORE NVIDIA</span>
+          <h2>Find the right place to start.</h2>
+        </div>
+        <div class="row g-3 mt-3 explore-grid">
+          <div class="col-6 col-lg-3"><a href="#gaming" class="explore-tile"><span class="tile-icon">▦</span><strong>GeForce</strong><span>Gaming and graphics</span><b>↗</b></a></div>
+          <div class="col-6 col-lg-3"><a href="#ai" class="explore-tile"><span class="tile-icon">◎</span><strong>AI & Data Science</strong><span>Build intelligent systems</span><b>↗</b></a></div>
+          <div class="col-6 col-lg-3"><a href="#robotics" class="explore-tile"><span class="tile-icon">⌘</span><strong>Developer</strong><span>Tools and resources</span><b>↗</b></a></div>
+          <div class="col-6 col-lg-3"><a href="#datacenter" class="explore-tile"><span class="tile-icon">▤</span><strong>Enterprise</strong><span>Solutions for business</span><b>↗</b></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="support">
+    <div class="container">
+      <div class="footer-top row gy-5">
+        <div class="col-lg-4 footer-brand-col">
+          <a class="brand-lockup footer-brand" href="#top">
+            <img src="assets/img/nvidia-mark.svg" alt="" class="brand-mark">
+            <span class="brand-word">NVIDIA</span>
+          </a>
+          <p>The engine of AI. Advancing accelerated computing to help solve the world's most challenging problems.</p>
+        </div>
+        <div class="col-6 col-lg-2 footer-column">
+          <h3>Company</h3>
+          <a href="#industries">About NVIDIA</a>
+          <a href="#latest">Newsroom</a>
+          <a href="#industries">Careers</a>
+          <a href="#industries">Investors</a>
+        </div>
+        <div class="col-6 col-lg-2 footer-column">
+          <h3>Products</h3>
+          <a href="#gaming">GeForce</a>
+          <a href="#datacenter">Data Center</a>
+          <a href="#ai">AI Platform</a>
+          <a href="#robotics">Robotics</a>
+        </div>
+        <div class="col-6 col-lg-2 footer-column">
+          <h3>Resources</h3>
+          <a href="#drivers" id="drivers">Drivers</a>
+          <a href="#support">Support</a>
+          <a href="#support">Developer Program</a>
+          <a href="#support">Documentation</a>
+        </div>
+        <div class="col-6 col-lg-2 footer-column">
+          <h3>Follow NVIDIA</h3>
+          <a href="https://www.linkedin.com/company/nvidia/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://www.youtube.com/user/nvidia" target="_blank" rel="noopener">YouTube ↗</a>
+          <a href="https://www.instagram.com/nvidia/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://x.com/nvidia" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-3">
+        <span>© 2026 NVIDIA Corporation. Educational recreation for practice.</span>
+        <div class="footer-legal"><a href="#support">Privacy</a><a href="#support">Terms</a><a href="#support">Accessibility</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-message" id="toastMessage" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
